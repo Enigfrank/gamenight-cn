@@ -218,7 +218,9 @@ gamenight-cn/
 
 ## 📝 许可协议
 
-MIT 许可证 — 允许自由使用与修改。
+本项目基于 [GNU Affero General Public License v3.0](./LICENSE) 发布.
+
+本项目在 [abhijatchaturvedi/gamenight](https://github.com/abhijatchaturvedi/gamenight) 的基础上修改而来,原项目采用 MIT 许可证,版权归原作者 Abhijat Chaturvedi 所有.
 
 ---
 

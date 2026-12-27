@@ -2,6 +2,7 @@
   "name": "gamenight",
   "version": "1.2.0",
   "description": "多人派对游戏",
+  "license": "AGPL-3.0-only",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
